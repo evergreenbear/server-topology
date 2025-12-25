@@ -1,5 +1,6 @@
 # Server Topology
 This document aims to outline how my server works. This includes [...]
+NOTE: start using `:Z,U` for volume mounts in user mode!!!!!
 
 ## Outline
 ### Services
